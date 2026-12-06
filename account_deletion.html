@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Your Belagavi Properties Account — Data Deletion Request</title>
+  <meta name="description" content="Request deletion of your Belagavi Properties account and associated personal data in accordance with Google Play Developer Policies.">
+  <style>
+    :root {
+      --brand-primary: #0F172A;
+      --brand-gold: #D97706;
+      --brand-gold-hover: #B45309;
+      --text-main: #0F172A;
+      --text-muted: #475569;
+      --bg: #F8FAFC;
+      --card-bg: #FFFFFF;
+      --card-alt: #F1F5F9;
+      --border: #CBD5E1;
+      --border-light: #E2E8F0;
+      --success-bg: #ECFDF5;
+      --success-border: #A7F3D0;
+      --success-text: #065F46;
+      --warning-bg: #FFFBEB;
+      --warning-border: #FDE68A;
+      --warning-text: #92400E;
+      --danger-bg: #FEF2F2;
+      --danger-border: #FECACA;
+      --danger-text: #991B1B;
+      --focus-ring: rgba(217, 119, 6, 0.35);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --brand-primary: #F8FAFC;
+        --brand-gold: #F59E0B;
+        --brand-gold-hover: #D97706;
+        --text-main: #F1F5F9;
+        --text-muted: #94A3B8;
+        --bg: #0B0F17;
+        --card-bg: #131B26;
+        --card-alt: #1A2433;
+        --border: #334155;
+        --border-light: #1E293B;
+        --success-bg: #064E3B;
+        --success-border: #047857;
+        --success-text: #A7F3D0;
+        --warning-bg: #78350F;
+        --warning-border: #B45309;
+        --warning-text: #FDE68A;
+        --danger-bg: #7F1D1D;
+        --danger-border: #B91C1C;
+        --danger-text: #FECACA;
+        --focus-ring: rgba(245, 158, 11, 0.45);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      color: var(--text-main);
+      background-color: var(--bg);
+      padding: 24px 16px 48px;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 18px;
+        border-radius: 12px;
+      }
+    }
+
+    .header {
+      border-bottom: 2px solid var(--border-light);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+    }
+
+    .brand-badge {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--brand-gold);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 22px;
+      }
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: var(--text-muted);
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-top: 32px;
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-top: 18px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 15px;
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    ul, ol {
+      padding-left: 24px;
+      margin-bottom: 16px;
+    }
+
+    li {
+      font-size: 15px;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13.5px;
+      background: var(--card-alt);
+      padding: 2px 6px;
+      border-radius: 4px;
+      border: 1px solid var(--border-light);
+    }
+
+    .alert-box {
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin: 18px 0;
+      font-size: 14.5px;
+    }
+
+    .alert-warning {
+      background: var(--warning-bg);
+      border: 1px solid var(--warning-border);
+      color: var(--warning-text);
+    }
+
+    .alert-danger {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      color: var(--danger-text);
+    }
+
+    .alert-success {
+      background: var(--success-bg);
+      border: 1px solid var(--success-border);
+      color: var(--success-text);
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 20px 0;
+    }
+
+    @media (max-width: 640px) {
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--card-alt);
+      border: 1px solid var(--border-light);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--brand-gold);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Request Form */
+    .form-container {
+      background: var(--card-alt);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin: 24px 0;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
+    .required {
+      color: #DC2626;
+    }
+
+    .helper-text {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="email"],
+    textarea,
+    select {
+      width: 100%;
+      padding: 10px 14px;
+      font-size: 14.5px;
+      color: var(--text-main);
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      outline: none;
+      border-color: var(--brand-gold);
+      box-shadow: 0 0 0 3px var(--focus-ring);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 20px;
+      font-size: 14.5px;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background-color 0.15s, transform 0.05s;
+      border: 1px solid transparent;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--brand-gold);
+      color: #FFFFFF;
+      border-color: var(--brand-gold);
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-gold-hover);
+    }
+
+    .btn-secondary {
+      background: var(--card-bg);
+      color: var(--text-main);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--card-alt);
+    }
+
+    .output-box {
+      display: none;
+      margin-top: 20px;
+      padding: 16px;
+      background: var(--card-bg);
+      border: 1px dashed var(--border);
+      border-radius: 8px;
+    }
+
+    .output-pre {
+      white-space: pre-wrap;
+      font-family: ui-monospace, monospace;
+      font-size: 13px;
+      background: var(--card-alt);
+      padding: 12px;
+      border-radius: 6px;
+      margin: 10px 0;
+      border: 1px solid var(--border-light);
+      word-break: break-word;
+    }
+
+    a {
+      color: var(--brand-gold);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .footer {
+      border-top: 1px solid var(--border-light);
+      margin-top: 36px;
+      padding-top: 20px;
+      font-size: 13px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    .footer-links {
+      margin-top: 8px;
+    }
+
+    .footer-links a {
+      margin: 0 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer-links a:hover {
+      color: var(--brand-gold);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <span class="brand-badge">Belagavi Properties</span>
+      <h1>Delete Your Belagavi Properties Account</h1>
+      <p class="subtitle">Public Account &amp; Personal Data Deletion Information &amp; Request Portal</p>
+    </header>
+
+    <section>
+      <p>
+        At <strong>Belagavi Properties</strong>, we respect your privacy and your right to control your personal data.
+        In compliance with Google Play Developer Policies and data protection standards, this page provides complete instructions on how you can request the permanent deletion of your account and associated personal information without requiring access to the mobile application.
+      </p>
+    </section>
+
+    <!-- SECTION 1: HOW TO REQUEST DELETION -->
+    <section>
+      <h2>1. How to Request Account Deletion</h2>
+      <p>You can request account deletion using either of the two methods below:</p>
+
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-title">Option A: In-App Self-Service</div>
+          <p>If you have the Belagavi Properties application installed on your device:</p>
+          <ol>
+            <li>Open the <strong>Belagavi Properties</strong> app.</li>
+            <li>Go to the <strong>Profile</strong> tab (bottom navigation).</li>
+            <li>Scroll down and tap <strong>Delete Account</strong>.</li>
+            <li>Confirm the prompt. Your personal identity is anonymized and active listings are archived immediately.</li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <div class="card-title">Option B: Public Web / Email Request</div>
+          <p>If you have uninstalled the app or cannot sign in:</p>
+          <ol>
+            <li>Fill out the simple request form below or email us directly.</li>
+            <li>We will verify your ownership of the account (via OTP or registered email).</li>
+            <li>Upon verification, your account profile is soft-deleted and PII is sanitized in accordance with our deletion policy.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: WEB REQUEST FORM -->
+    <section>
+      <h2>2. Public Account Deletion Request Form</h2>
+      <p>
+        Use this form to generate a structured account deletion request.
+        For your safety, this static form <strong>never collects passwords</strong> and does not make direct unauthenticated database modifications.
+        It prepares an authorized request sent directly to our compliance team.
+      </p>
+
+      <div class="form-container">
+        <form id="deletionForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="reqPhone">Registered Mobile Number <span class="required">*</span></label>
+            <input type="tel" id="reqPhone" name="phone" placeholder="+91 9876543210" required autocomplete="tel">
+            <div class="helper-text">The phone number used for mobile OTP login.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="reqEmail">Registered Email Address (Optional)</label>
+            <input type="email" id="reqEmail" name="email" placeholder="yourname@example.com" autocomplete="email">
+            <div class="helper-text">Provide if you registered via Google Sign-In or provided an email in your profile.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="reqName">Full Name (As shown in profile)</label>
+            <input type="text" id="reqName" name="name" placeholder="Ramesh Patil" autocomplete="name">
+          </div>
+
+          <div class="form-group">
+            <label for="reqReason">Reason for Deletion (Optional)</label>
+            <select id="reqReason" name="reason">
+              <option value="No longer looking for property">No longer looking for property</option>
+              <option value="Found a property">Found a property</option>
+              <option value="Duplicate account">Duplicate account</option>
+              <option value="Privacy concerns">Privacy concerns</option>
+              <option value="Other">Other / Not specified</option>
+            </select>
+          </div>
+
+          <div class="alert-box alert-warning">
+            <strong>⚠️ Identity Verification Notice:</strong> To protect account holders against unauthorized or fraudulent deletion requests, our support team will verify account ownership (such as sending a confirmation code to the registered mobile number or verifying the registered email address) prior to processing.
+          </div>
+
+          <div class="btn-group">
+            <button type="submit" class="btn btn-primary">✉️ Send Request via Email</button>
+            <button type="button" class="btn btn-secondary" onclick="copyRequestText()">📋 Copy Request Text</button>
+          </div>
+        </form>
+
+        <div id="outputBox" class="output-box">
+          <strong>Structured Request Preview:</strong>
+          <pre id="outputPre" class="output-pre"></pre>
+          <div class="alert-box alert-success" id="copySuccessMsg" style="display: none;">
+            ✅ Request text copied to clipboard! You can paste and email it to <strong>privacy@belagaviproperties.com</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: DATA RETENTION & DELETION DISCLOSURE -->
+    <section>
+      <h2>3. What Information Is Deleted vs. Retained</h2>
+
+      <h3>A. Personal Data Deleted or Anonymized:</h3>
+      <ul>
+        <li><strong>Profile Identity:</strong> Display name, registered phone number, email address, avatar image, company name, and RERA registration number are permanently sanitized or wiped.</li>
+        <li><strong>Firebase Authentication Coupling:</strong> Authentication mapping is permanently decoupled and scrambled (<code>DELETED_&lt;id&gt;</code>) to prevent silent resurrection upon subsequent re-authentication.</li>
+        <li><strong>Active Property Listings:</strong> All active, published, and pending marketplace listings owned by the user are immediately archived and unlisted from public search.</li>
+        <li><strong>Sponsored Ad Campaigns:</strong> All active, scheduled, and submitted advertising campaigns are paused.</li>
+        <li><strong>Saved Searches &amp; Alerts:</strong> All property preferences, saved requirements, saved search filters, and property watch notifications are deactivated.</li>
+        <li><strong>Unused Entitlements:</strong> Unused paid listing or unlock quotas are revoked.</li>
+      </ul>
+
+      <h3>B. Statutory Data Retained for Legal &amp; Audit Reasons:</h3>
+      <p>In strict compliance with applicable laws, tax regulations, and accounting standards in India:</p>
+      <ul>
+        <li><strong>Financial &amp; Tax Records:</strong> Invoices, payment order IDs, and transaction ledgers (e.g. GST receipts for paid services) are retained for the statutory period required by Indian tax laws. These records are held in a sanitized financial archive without marketing or profiling use.</li>
+        <li><strong>Formal Dispute &amp; Legal Notices:</strong> Where public legal dispute listings or formal objections have been recorded under statutory requirements, the formal public legal records are preserved for legal and evidentiary integrity without personal contact details.</li>
+      </ul>
+    </section>
+
+    <!-- SECTION 4: CONTACT & SUPPORT DETAILS -->
+    <section>
+      <h2>4. Compliance &amp; Grievance Contact Information</h2>
+      <p>If you have any questions or require assistance with your account deletion request, contact our team:</p>
+      <ul>
+        <li><strong>Application Brand:</strong> Belagavi Properties</li>
+        <li><strong>Privacy &amp; Data Deletion Email:</strong> <a href="mailto:privacy@belagaviproperties.com">privacy@belagaviproperties.com</a></li>
+        <li><strong>Customer Support Email:</strong> <a href="mailto:support@belagaviproperties.com">support@belagaviproperties.com</a></li>
+        <li><strong>Support / WhatsApp Contact:</strong> <a href="tel:+919113219906">+91 9113219906</a></li>
+        <li><strong>Location:</strong> Belagavi, Karnataka, India</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <p>&copy; 2026 Belagavi Properties. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a> •
+        <a href="account_deletion.html">Account Deletion</a> •
+        <a href="mailto:privacy@belagaviproperties.com">Contact Grievance Officer</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    function buildRequestPayload() {
+      const phone = document.getElementById('reqPhone').value.trim();
+      const email = document.getElementById('reqEmail').value.trim();
+      const name = document.getElementById('reqName').value.trim();
+      const reason = document.getElementById('reqReason').value;
+
+      return {
+        subject: 'Belagavi Properties — Account Deletion Request (' + (phone || email || 'User') + ')',
+        body: 'ACCOUNT & DATA DELETION REQUEST\\n' +
+              'Application: Belagavi Properties\\n' +
+              '----------------------------------------\\n' +
+              'Registered Mobile: ' + (phone || 'Not provided') + '\\n' +
+              'Registered Email: ' + (email || 'Not provided') + '\\n' +
+              'Full Name: ' + (name || 'Not provided') + '\\n' +
+              'Reason for Deletion: ' + reason + '\\n' +
+              'Requested At: ' + new Date().toISOString() + '\\n' +
+              '----------------------------------------\\n' +
+              'I request the permanent deletion of my Belagavi Properties account, ' +
+              'anonymization of my personal data, and archival of my active listings in ' +
+              'accordance with the Belagavi Properties Deletion Policy.'
+      };
+    }
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      const payload = buildRequestPayload();
+      const mailtoUrl = 'mailto:privacy@belagaviproperties.com' +
+        '?cc=support@belagaviproperties.com' +
+        '&subject=' + encodeURIComponent(payload.subject) +
+        '&body=' + encodeURIComponent(payload.body.replace(/\\n/g, '\\r\\n'));
+
+      showOutput(payload.body);
+      window.location.href = mailtoUrl;
+    }
+
+    function copyRequestText() {
+      const payload = buildRequestPayload();
+      const formatted = payload.body.replace(/\\n/g, '\n');
+      showOutput(payload.body);
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(formatted).then(() => {
+          showCopySuccess();
+        }).catch(() => {
+          fallbackCopy(formatted);
+        });
+      } else {
+        fallbackCopy(formatted);
+      }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showCopySuccess();
+      } catch (e) {
+        alert('Please copy the text shown in the box below.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    function showOutput(text) {
+      const box = document.getElementById('outputBox');
+      const pre = document.getElementById('outputPre');
+      pre.textContent = text.replace(/\\n/g, '\n');
+      box.style.display = 'block';
+    }
+
+    function showCopySuccess() {
+      const msg = document.getElementById('copySuccessMsg');
+      msg.style.display = 'block';
+      setTimeout(() => {
+        msg.style.display = 'none';
+      }, 5000);
+    }
+  </script>
+</body>
+</html>
